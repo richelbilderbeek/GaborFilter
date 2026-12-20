@@ -10,5 +10,4 @@ tools](https://richelbilderbeek.github.io/tools/).
 ## Links
 
 - [Run GaborFilter in your browser](run.md)
-- [Source code](https://github.com/richelbilderbeek/GaborFilter)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
