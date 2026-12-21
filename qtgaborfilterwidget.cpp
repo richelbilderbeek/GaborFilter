@@ -116,18 +116,6 @@ std::vector<std::string> ribi::QtGaborFilterWidget::GetVersionHistory() noexcept
   };
 }
 
-///OnResize is calgaborfilter when the geometry of the GaborFilterWidget is changed
-void ribi::QtGaborFilterWidget::OnResize()
-{
-  this->setGeometry(
-    this->GetWidget()->GetLeft(),
-    this->GetWidget()->GetTop(),
-    this->GetWidget()->GetWidth(),
-    this->GetWidget()->GetHeight()
-  );
-  this->repaint();
-}
-
 void ribi::QtGaborFilterWidget::paintEvent(QPaintEvent *)
 {
   QPainter p(this);

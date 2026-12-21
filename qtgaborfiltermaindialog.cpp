@@ -36,6 +36,8 @@ ribi::QtToolGaborFilterMainDialog::QtToolGaborFilterMainDialog(QWidget *parent)
     ui(new Ui::QtToolGaborFilterMainDialog)
 {
   ui->setupUi(this);
+  //A sigma of zero is invalid
+  ui->slider_sigma->setMinimum(1);
   this->on_dial_angle_sliderMoved(ui->dial_angle->value());
   this->on_slider_frequency_sliderMoved(ui->slider_frequency->value());
   this->on_slider_sigma_sliderMoved(ui->slider_sigma->value());

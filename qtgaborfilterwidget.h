@@ -66,9 +66,6 @@ protected:
 private:
   boost::scoped_ptr<GaborFilterWidget> m_widget;
 
-  ///OnResize is called when the geometry of the GaborFilterWidget is changed
-  void OnResize();
-
 public:
   static std::string GetVersion() noexcept;
   static std::vector<std::string> GetVersionHistory() noexcept;
